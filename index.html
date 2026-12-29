@@ -80,6 +80,9 @@ footer{text-align:center;color:var(--muted);font-size:13px}
 .orn{display:flex;align-items:center;gap:14px;color:var(--gold);font-size:16px;line-height:1}
 .orn i{display:block;width:clamp(48px,16vw,90px);height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
 .orn i:last-child{transform:scaleX(-1)}
+.ask{margin:6px 0 0;font:600 clamp(18px,5vw,23px)/1.35 var(--display);color:var(--gold);text-wrap:balance;text-align:center;max-width:22em}
+.finger{display:block;font-size:46px;line-height:1;text-decoration:none;animation:point 1.1s ease-in-out infinite}
+@keyframes point{0%,100%{transform:translateY(-4px)}50%{transform:translateY(12px)}}
 .hny{margin:-6px 0 0;font:400 clamp(40px,11vw,62px)/1.1 'Great Vibes',var(--display);color:#f6e3ad;text-shadow:0 0 26px #e8bd6666;text-align:center}
 .guest{border:0;border-radius:6px;box-shadow:inset 0 0 0 1px #e8bd66aa,inset 0 0 0 5px #1a060d,inset 0 0 0 6px #e8bd6655}
 .zoom{--p:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid transparent;border-radius:150px 150px 24px 24px;
@@ -106,6 +109,8 @@ footer::before{content:"\2726";display:block;color:var(--gold);font-size:16px;ma
     <div class="guest" id="guest">Honourable Guest</div>
     <p class="remind big" id="r2"></p>
     <p class="msg" data-k="intro"></p>
+    <p class="ask">We kindly remind you to confirm your attendance</p>
+    <a class="finger" href="#rsvp" aria-label="Scroll down to confirm your attendance">&#128071;</a>
     <a class="btn" id="go" href="#rsvp">RSVP now</a>
   </header>
 
